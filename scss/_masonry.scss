@@ -1,0 +1,17 @@
+.container-pictures {
+	padding: 0 10px;
+
+	.item-box {
+		padding-right: 0;
+    	padding-left: 0;
+    	border: 5px solid #f4f6fb;
+
+		.image-item {
+			border-radius: 3px;
+			object-fit: cover;
+	    	height: 100%;
+	    	width: 100%;
+		}
+	}
+
+}

@@ -1,0 +1,145 @@
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Media Manager - Addin</title>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="css/select2/select2.min.css"/>
+	<link rel="stylesheet" type="text/css" href="css/styles.css">
+
+</head>
+<body>
+	<main>
+		<header class="py-3 bg-dark text-white">
+		    <div class="container">
+		      	<div class="d-flex justify-content-start">
+			        <a href="https://media.templet.io" class="d-flex align-items-center text-white text-decoration-none" target="_blank">
+			        	<svg xmlns="http://www.w3.org/2000/svg" width="160" height="22.516" viewBox="0 0 160 22.516">
+						  <g id="Grupo_158" data-name="Grupo 158" transform="translate(0 -13.728)">
+						    <path id="Trazado_5" data-name="Trazado 5" d="M10.119-2.656h2.518v-6.61a2.979,2.979,0,0,1,2.905-3.22c1.743,0,2.639,1.4,2.639,3.172v6.658H20.7V-9.314c0-3.462-1.743-5.52-5.06-5.52a4.333,4.333,0,0,0-4.092,2.373,3.777,3.777,0,0,0-3.753-2.4,3.578,3.578,0,0,0-3.341,1.792l-.169-1.525H1.96V-2.656H4.454v-6.61A3,3,0,0,1,7.335-12.51c1.767,0,2.784,1.477,2.784,3.244ZM24.573-7.644h9.684c.024-.363.048-.726.048-1.065,0-4.116-2.494-6.15-6.053-6.15a5.974,5.974,0,0,0-6.271,6.222c0,3.825,2.518,6.319,6.44,6.319a7.029,7.029,0,0,0,5.133-2.034L31.933-5.925a4.9,4.9,0,0,1-3.462,1.283C26.268-4.641,24.791-5.8,24.573-7.644ZM31.861-9.75H24.621a3.507,3.507,0,0,1,3.7-2.881C30.359-12.631,31.691-11.663,31.861-9.75ZM47.6-19.58H45.1v6.852a4.953,4.953,0,0,0-4.188-2.131c-3.462,0-6.053,2.155-6.053,6.222a5.8,5.8,0,0,0,6.1,6.222A4.7,4.7,0,0,0,45.1-4.545l.145,1.888H47.6Zm-6.464,7.07a3.749,3.749,0,0,1,3.8,3.874,3.755,3.755,0,0,1-3.8,3.9,3.655,3.655,0,0,1-3.777-3.9A3.635,3.635,0,0,1,41.133-12.51ZM49.486-18.1a1.484,1.484,0,0,0,1.55,1.55,1.484,1.484,0,0,0,1.55-1.55,1.464,1.464,0,0,0-1.55-1.525A1.464,1.464,0,0,0,49.486-18.1Zm2.784,3.462H49.777V-2.656H52.27Zm11.767.048L63.964-12.7A4.581,4.581,0,0,0,59.9-14.858a5.868,5.868,0,0,0-6.174,6.222c0,4.067,2.639,6.295,6.125,6.295a4.669,4.669,0,0,0,4.116-2.252l.121,1.937h2.373V-14.592Zm-3.946,2.01a3.761,3.761,0,0,1,3.874,3.946,3.767,3.767,0,0,1-3.874,3.971,3.776,3.776,0,0,1-3.874-3.971A3.77,3.77,0,0,1,60.091-12.583Zm8.256,8.595a1.5,1.5,0,0,0,1.55,1.55,1.492,1.492,0,0,0,1.525-1.55A1.472,1.472,0,0,0,69.9-5.513,1.478,1.478,0,0,0,68.347-3.988Zm8.3-14.042-2.518.266v3.2h-2.3v2.155h2.3v5.69c0,2.76,1.38,4.213,3.874,4.213A6.137,6.137,0,0,0,80.6-3.043l-.726-2.131a3.28,3.28,0,0,1-1.525.412c-1.162,0-1.719-.7-1.719-1.961v-5.69h3.511v-2.155H76.651ZM83.309-7.644h9.684c.024-.363.048-.726.048-1.065,0-4.116-2.494-6.15-6.053-6.15a5.974,5.974,0,0,0-6.271,6.222c0,3.825,2.518,6.319,6.44,6.319a7.029,7.029,0,0,0,5.133-2.034L90.669-5.925a4.9,4.9,0,0,1-3.462,1.283C85-4.641,83.527-5.8,83.309-7.644ZM90.6-9.75H83.357a3.507,3.507,0,0,1,3.7-2.881C89.1-12.631,90.427-11.663,90.6-9.75Zm11.888,7.094H105v-6.61a2.979,2.979,0,0,1,2.905-3.22c1.743,0,2.639,1.4,2.639,3.172v6.658h2.518V-9.314c0-3.462-1.743-5.52-5.06-5.52a4.333,4.333,0,0,0-4.092,2.373,3.777,3.777,0,0,0-3.753-2.4,3.578,3.578,0,0,0-3.341,1.792l-.169-1.525H94.325V-2.656h2.494v-6.61A3,3,0,0,1,99.7-12.51c1.767,0,2.784,1.477,2.784,3.244Zm12.59,5.544h2.494V-4.351a4.851,4.851,0,0,0,4.213,2.01c3.7,0,6.029-2.615,6.029-6.271a5.888,5.888,0,0,0-6.029-6.222,4.981,4.981,0,0,0-4.213,2.179l-.145-1.937h-2.348Zm6.464-7.651a3.718,3.718,0,0,1-3.753-3.85,3.622,3.622,0,0,1,3.753-3.8,3.577,3.577,0,0,1,3.777,3.8A3.682,3.682,0,0,1,121.538-4.762ZM131.852-19.58h-2.494V-2.656h2.494Zm4.14,11.936h9.684c.024-.363.048-.726.048-1.065,0-4.116-2.494-6.15-6.053-6.15A5.974,5.974,0,0,0,133.4-8.636c0,3.825,2.518,6.319,6.44,6.319a7.029,7.029,0,0,0,5.133-2.034l-1.622-1.574a4.9,4.9,0,0,1-3.462,1.283C137.687-4.641,136.21-5.8,135.992-7.644ZM143.28-9.75H136.04a3.507,3.507,0,0,1,3.7-2.881C141.778-12.631,143.11-11.663,143.28-9.75Zm7.578-8.28-2.518.266v3.2h-2.3v2.155h2.3v5.69c0,2.76,1.38,4.213,3.874,4.213a6.137,6.137,0,0,0,2.591-.533l-.726-2.131a3.281,3.281,0,0,1-1.525.412c-1.162,0-1.719-.7-1.719-1.961v-5.69h3.511v-2.155h-3.486Z" transform="translate(-1.96 33.356)" fill="#fff"/>
+						    <path id="Trazado_6" data-name="Trazado 6" d="M3.026,0A3.026,3.026,0,1,1,0,3.026,3.026,3.026,0,0,1,3.026,0Z" transform="translate(153.947 25.512)" fill="#23dd87"/>
+						  </g>
+						</svg>
+			        </a>
+		      	</div>
+		    </div>
+  		</header>
+
+  		<div class="container pb-3">
+  			<h5 class="pt-3 mb-1">Browse through images and icons.</h5>
+  			<p class="text-muted mb-3">(Click on the items you want to add them to your presentation)</p>
+	    	<!-- <div class="d-grid gap-3">
+	    		<ul class="nav nav-pills mb-3 nav-justified view-mode" id="pills-tab" role="tablist">
+					<li class="nav-item" role="presentation">
+				  		<button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true" data-view="0">Pictures</button>
+				  	</li>
+				  	<li class="nav-item" role="presentation">
+				    	<button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false" data-view="1">Thumbnails</button>
+				  	</li>
+				</ul>
+	    	</div> -->
+	    	<div class="filter-container col-12">
+	    		<nav class="navbar navbar-light" aria-label="Filters">
+				    <div class="container-fluid">
+				     	<a class="navbar-brand" href="#">Filters</a>
+				     	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#filters" aria-controls="filters" aria-expanded="false" aria-label="Toggle navigation">
+				     		<div class="navbar-open">
+				     			<img src="image/icon-plus.svg" style="width: 16px; height: 16px;" class="ico-plus">
+				     			<img src="image/icon-less.svg" style="width: 16px; height: 16px;" class="ico-minus">
+				     		</div>
+				      	</button>
+
+				      	<div class="navbar-collapse pt-2" id="filters" style="">
+				        	<ul class="navbar-nav me-auto mb-2">
+				        		<li class="nav-item">
+				        			<div class="mb-3">
+										<label for="drop-category" class="form-label">Category</label>
+										<select class="form-select" id="drop-category" data-toggle="drop-category">
+				                            <option value="0">Select Category</option>
+				                        </select>
+									</div>
+				        		</li>	
+				          		<li class="nav-item">
+				            		<div class="mb-3">
+										<label for="drop-preset" class="form-label">Presets</label>
+										<select class="form-select" id="drop-preset" data-toggle="drop-preset">
+				                            <option value="0">All presets</option>
+				                        </select>
+									</div>
+				          		</li>
+				          		<!-- <li class="nav-item">
+				            		<div class="mb-3">
+										<label for="drop-date" class="form-label">Date</label>
+										<select class="form-select" id="drop-date" data-toggle="drop-date">
+				                            <option value="0">All months</option>
+				                        </select>
+									</div>
+				          		</li> -->
+				          		<li class="nav-item">
+				            		<div class="mb-3">
+										<label for="drop-tags" class="form-label">Tags</label>
+										<select class="form-select js-select2" id="drop-tags" data-toggle="drop-tags">
+				                            <option value="0">All tags</option>
+				                        </select>
+									</div>
+				          		</li>
+				        	</ul>
+				      </div>
+				    </div>
+			 	</nav>
+	    	</div>
+	    	<div class="col-12 mt-3">
+	    		<div class="tab-content" id="pills-tabContent">
+				  	<div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" >
+				  		<div class="container-pictures row"></div>
+				  	</div>
+				  	<div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" >
+				  		<div class="container-thumbnails row"></div>
+				  	</div>
+				</div>
+	    	</div>
+
+	    	<nav role="navigation" aria-label="Pagination Navigation" class="pagination d-block justify-content-between align-items-center mt-5">
+		        
+	    		<div class="row text-center">
+	    			<div class="col-12">
+	    				<div class="nav-pages mx-auto">
+				            <button class="page-nav btn-previous previous relative inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 leading-5 rounded-md hover:text-gray-500 focus:outline-none focus:ring ring-gray-300 focus:border-blue-300 active:bg-gray-100 active:text-gray-700 transition ease-in-out duration-150" data-page="" style="min-width: 140px; margin-bottom: 10px;">
+								<img src="image/ico-prev.png" class="nav-arrow nav-prev">
+								<img src="image/ico-prev_on.png" class="nav-arrow nav-prev_on">
+								Previous
+				            </button>
+				            <button class="page-nav btn-next relative inline-flex items-center px-4 py-2 ml-3 text-sm font-medium text-gray-700 bg-white border border-gray-300 leading-5 rounded-md hover:text-gray-500 focus:outline-none focus:ring ring-gray-300 focus:border-blue-300 active:bg-gray-100 active:text-gray-700 transition ease-in-out duration-150" data-page="" style="min-width: 140px; margin-bottom: 10px;">
+				                Next
+				                <img src="./image/ico-next.png" class="nav-arrow nav-next">
+				            </button>
+				        </div>
+	    			</div>
+	    		</div>
+		        
+	    		<div class="row text-center my-3">
+	    			<div class="col-12">
+	    				<div class="d-block align-items-center count-page mx-auto">
+				            <div class="text-sm text-gray-700 leading-5">
+				                Page
+				                <span class="font-medium current-page">73</span>
+				                of
+				                <span class="font-medium last-page">182</span>
+				            </div>
+				        </div>
+	    			</div>
+	    		</div>
+		        
+
+		    </nav>
+	  	</div>
+
+	</main> 
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+	<script src="js/select2/select2.full.min.js"></script>
+	<script src="js/main.js" type="text/javascript"></script>
+</body>
+</html>

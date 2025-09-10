@@ -1,0 +1,674 @@
+<!-- Copyright (c) Microsoft Corporation. All rights reserved. Licensed under the MIT License. -->
+<!-- This file shows how to design a first-run page that provides a welcome screen to the user about the features of the add-in. -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contoso Task Pane Add-in</title>
+
+    <!-- Office JavaScript API -->
+    <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1.1/hosted/office.js"></script>
+
+    <!-- For more information on Fluent UI, visit https://developer.microsoft.com/fluentui#/. -->
+    <link rel="stylesheet" href="https://static2.sharepointonline.com/files/fabric/office-ui-fabric-core/9.6.1/css/fabric.min.css"/>
+
+    <!-- Template styles -->
+    <link href="taskpane.css" rel="stylesheet" type="text/css" />
+	<script src="https://kit.fontawesome.com/189f0c1be7.js"></script>
+
+</head>
+
+<body class="ms-font-m ms-welcome ms-Fabric">
+    <header class="ms-welcome__header ms-bgColor-neutralLighter">
+        <img width="90" height="90" src=".https://templet.io/templet/productivity-tools/powerpoint-addin/assets/logo.png" alt="Contoso" title="Contoso" />
+        <!--<h1 class="ms-font-su">Welcome</h1>-->
+    </header>
+    <section id="sideload-msg" class="ms-welcome__main">
+        <h2 class="ms-font-xl">Please sideload your add-in to see app body.</h2>
+    </section>
+    <main id="app-body" class="ms-welcome__main" style="display: none;">
+		<h2 class="ms-font-xl">Get ready to build your next great content piece! </h2>
+        <!--<h2 class="ms-font-xl"> Discover what Office Add-ins can do for you today! </h2>
+        <ul class="ms-List ms-welcome__features">
+            <li class="ms-ListItem">
+                <i class="ms-Icon ms-Icon--Ribbon ms-font-xl"></i>
+                <span class="ms-font-m">Achieve more with Office integration</span>
+            </li>
+            <li class="ms-ListItem">
+                <i class="ms-Icon ms-Icon--Unlock ms-font-xl"></i>
+                <span class="ms-font-m">Unlock features and functionality</span>
+            </li>
+            <li class="ms-ListItem">
+                <i class="ms-Icon ms-Icon--Design ms-font-xl"></i>
+                <span class="ms-font-m">Create and visualize like a pro</span>
+            </li>
+        </ul>
+        <p class="ms-font-l">Modify the source files, then click <b>Run</b>.</p>
+        <div role="button" id="run" class="ms-welcome__action ms-Button ms-Button--hero ms-font-xl">
+            <span class="ms-Button-label">Run</span>
+        </div>
+		<img src="https://frontiermarketinghub.com/productivity-tools/taskcreator/assets/logo.png" width="22" alt="Images" />-->
+		
+    <div id="content-main" style="top:0" class="content-box">
+		<!--<div id="scripttest" style="display:none">script test</div>-->
+        <div class="padding">
+
+
+
+            <p class="m0 mt-20">Browse through icons, images and slidesss.</p>
+
+            <small class="text-gray">(Click on the items you want to add them to your presentation) </small>
+
+
+
+            <div id="tabsContainer" class="mt-20 tab-header">
+
+                <div class="tab">
+
+                    <button class="tablinks openTab tooltip active sb-left" cat="icons"> 
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/ProductivityToolsWeb/Images/ico-icons.svg" width="22" alt="Icons">   
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Icons
+
+                        </span>
+
+                    </button> 
+
+
+
+                    <button class="tablinks openTab tooltip" cat="images">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/ProductivityToolsWeb/Images/ico-images.svg" width="22" alt="Images"> 
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Images
+
+                        </span>
+
+                    </button>
+
+
+
+                    <button class="tablinks openTab tooltip" cat="slides">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/ProductivityToolsWeb/Images/ico-slide-sets.svg" width="22" alt="Slide Sets"> 
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Slide Sets
+
+                        </span>
+
+                    </button>
+
+
+
+                    <button class="tablinks openTab tooltip" cat="decks">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/ProductivityToolsWeb/Images/ico-full-decks.svg" width="22" alt="Full Decks"> 
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Full Decks
+
+                        </span>
+
+                    </button>
+
+
+
+                    <button class="tablinks openTab tooltip" cat="diagrams">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/ProductivityToolsWeb/Images/ico-diagrams.svg" width="22" alt="Diagrams"> 
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Diagrams 
+
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- icons -->
+
+                <div id="icons" class="tabcontent">
+
+                    <!-- item -->
+
+                    <button class="accordion">Building</button>
+
+                    <div id="building" class="panel"> 
+
+                        <div id="building-icons"></div> 
+
+                    </div>
+
+                    <!-- item -->
+
+
+
+                    <!-- item -->
+
+                    <button class="accordion">Cloud</button>
+
+                    <div class="panel">
+
+                        <div id="cloud-icons"></div>
+
+                    </div>
+
+                    <!-- item -->
+
+
+
+                    <!-- item -->
+
+                    <button class="accordion">Connectivity</button>
+
+                    <div class="panel">
+
+                        <div id="connectivity-icons"></div>
+
+                    </div>
+
+                    <!-- item -->
+
+
+
+                    <!-- item -->
+
+                    <button class="accordion">Hardware</button>
+
+                    <div id="hardware" class="panel"> 
+
+                        <div id="hardware-icons"></div> 
+
+                    </div>
+
+                    <!-- item -->
+
+
+
+                    <!-- item -->
+
+                    <button class="accordion">Info</button>
+
+                    <div id="info" class="panel"> 
+
+                        <div id="info-icons"></div> 
+
+                    </div>
+
+                    <!-- item -->
+
+
+
+                    <!-- item -->
+
+                    <button class="accordion">Networking</button>
+
+                    <div id="networking" class="panel">
+
+                        <div id="networking-icons"></div>     
+
+                    </div>
+
+                    <!-- item -->
+
+
+
+                    <!-- item -->
+
+                    <button class="accordion">User</button>
+
+                    <div id="user" class="panel"> 
+
+                        <div id="user-icons"></div> 
+
+                    </div>
+
+                    <!-- item -->
+
+                </div>
+
+                <!-- icons -->
+
+
+
+                <!-- images -->
+
+                <div id="images" class="tabcontent">
+
+                    <!-- <div id="image-container"></div> -->
+
+
+
+                    <div class="input-group mb-10">
+
+                        <select id="s" required>
+
+                            <option value='' selected disabled>Search...</option>
+
+                            <option>Challenges</option>
+
+                            <option>Datacenters</option>
+
+                            <option>Onboarding</option>
+
+                            <option>Use Cases</option>
+
+                        </select>
+
+                        <br>
+
+                        <select id="s2" class="ml-5" required>
+
+                            <option value='' selected disabled>Layout...</option>
+
+                            <option>Full Screen</option>
+
+                            <option>Horizontal</option>
+
+                            <option>Vertical</option>
+
+                        </select>
+
+
+
+                        <svg class="defs">
+
+                            <symbol id="arrow" viewbox="0 0 10 6"><polyline points="1 1 5 5 9 1"/></symbol>
+
+                        </svg>
+
+
+
+                        <div class="input-group-append">
+
+                            <button class="btn btn-search" type="button"><i class="fas fa-search"></i></button>
+
+                        </div>
+
+                    </div>
+
+                    <div id="image-container"></div>
+
+                    <!--<div class="box-row">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/images/original.png" class="item-img w-70 pb-5" alt="">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/images/vertical.png" class="item-img w-30 pb-5 pl-5" alt="">
+
+                    </div>
+
+
+
+                    <div class="box-row">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/images/horizontal.png" class="item-img w-100 pb-5" alt="">
+
+                    </div>
+
+
+
+                    <div class="box-row">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/images/vertical.png" class="item-img w-30 pb-5" alt="">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/images/original.png" class="item-img w-70 pb-5 pl-5" alt="">
+
+                    </div>
+
+
+
+                    <div class="box-row">
+
+                        <img src="https://frontiermarketinghub.com/productivity-tools/images/horizontal.png" class="item-img w-100 pb-5" alt="">
+
+                    </div>-->
+
+                </div>
+
+                <!-- images -->
+
+
+
+                <!-- slides -->
+
+                <div id="slides" class="tabcontent">
+
+                    <!-- item -->
+
+                    <div class="embed-responsive embed-responsive-16by9 border mt-10">
+
+                        <iframe class="slides embed-responsive-item" src=""></iframe>
+
+                    </div>
+
+                    <a class="slides d-block mt-10 tooltip" href="" download>
+
+                        <button class="btn-download">Download &nbsp;<i class="fas fa-download"></i></button>
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Basic
+
+                        </span>
+
+                    </a>
+
+
+
+                    <hr class="mt-20 mb-20">
+
+
+
+                    <div class="embed-responsive embed-responsive-16by9 border">
+
+                        <iframe class="slides embed-responsive-item" src=""></iframe>
+
+                    </div>
+
+                    <a class="slides d-block mt-10 tooltip" href="" download>
+
+                        <button class="btn-download">Download &nbsp;<i class="fas fa-download"></i></button>
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Calendars
+
+                        </span>
+
+                    </a>
+
+
+
+                    <hr class="mt-20 mb-20">
+
+
+
+                    <div class="embed-responsive embed-responsive-16by9 border">
+
+                        <iframe class="slides embed-responsive-item" src=""></iframe>
+
+                    </div>
+
+                    <a class="slides d-block mt-10 tooltip" href="" download>
+
+                        <button class="btn-download">Download &nbsp;<i class="fas fa-download"></i></button>
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Charts
+
+                        </span>
+
+                    </a>
+
+
+
+                    <hr class="mt-20 mb-20">
+
+
+
+                    <div class="embed-responsive embed-responsive-16by9 border">
+
+                        <iframe class="slides embed-responsive-item" src=""></iframe>
+
+                    </div>
+
+                    <a class="slides d-block mt-10 tooltip" href="" download>
+
+                        <button class="btn-download">Download &nbsp;<i class="fas fa-download"></i></button>
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Diagrams
+
+                        </span>
+
+                    </a>
+
+                    <!-- item -->
+
+                </div>
+
+                <!-- slides -->
+
+
+
+                <!-- Full Decks -->
+
+                <div id="decks" class="tabcontent">
+
+                    <!-- item -->
+
+                    <div class="embed-responsive embed-responsive-16by9 border mt-20">
+
+                        <iframe class="decks embed-responsive-item" src=""></iframe>
+
+                    </div>
+
+                    <a class="decks d-block mt-10 tooltip" href="" download>
+
+                        <button class="btn-download">Download &nbsp;<i class="fas fa-download"></i></button>
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Why Frontier
+
+                        </span>
+
+                    </a>
+
+
+
+                    <hr class="mt-20 mb-20">
+
+
+
+                    <div class="embed-responsive embed-responsive-16by9 border">
+
+                        <iframe class="decks embed-responsive-item" src=""></iframe>
+
+                    </div>
+
+                    <a class="decks d-block mt-10 tooltip" href="" download>
+
+                        <button class="btn-download">Download &nbsp;<i class="fas fa-download"></i></button>
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            Ethernet
+
+                        </span>
+
+                    </a>
+
+
+
+                    <hr class="mt-20 mb-20">
+
+
+
+                    <div class="embed-responsive embed-responsive-16by9 border">
+
+                        <iframe class="decks embed-responsive-item" src=""></iframe>
+
+                    </div>
+
+                    <a class="decks d-block mt-10 tooltip" href="" download>
+
+                        <button class="btn-download">Download &nbsp;<i class="fas fa-download"></i></button>
+
+                        <span id="tooltip-span" class="tooltip-hover">
+
+                            WLAN
+
+                        </span>
+
+                    </a>
+
+                    <!-- item -->
+
+                </div>
+
+                <!-- Full Decks -->
+
+                
+
+                <!-- diagrams -->
+
+                <div id="diagrams" class="tabcontent">
+
+                    <!-- item -->
+
+                    <button class="accordion">Networking</button>
+
+                    <div class="panel">
+
+                        <!--<div id="diagram-networking"></div>-->
+
+                        <div id="diagram-networking" class="list-group">
+
+                            <!-- item -->
+
+                            <!--<a class="list-group-item list-group-item-action tooltip"> 
+
+                                EIA
+
+                                <span id="tooltip-span" class="tooltip-hover">
+
+                                    Ethernet Internet Access
+
+                                </span>
+
+                            </a>
+
+
+
+                            <a class="list-group-item list-group-item-action tooltip"> 
+
+                                EP-LAN
+
+                                <span id="tooltip-span" class="tooltip-hover">
+
+                                    EP-LAN / EP VP-LAN
+
+                                </span>
+
+                            </a>
+
+
+
+                            <a class="list-group-item list-group-item-action tooltip"> 
+
+                                EP-LINE
+
+                                <span id="tooltip-span" class="tooltip-hover">
+
+                                    EP-LINE
+
+                                </span>
+
+                            </a>
+
+
+
+                            <a class="list-group-item list-group-item-action tooltip"> 
+
+                                EVPL
+
+                                <span id="tooltip-span" class="tooltip-hover">
+
+                                    EP-Virtual Private Line
+
+                                </span>
+
+                            </a>
+
+
+
+                            <a class="list-group-item list-group-item-action tooltip"> 
+
+                                SD-WAN
+
+                                <span id="tooltip-span" class="tooltip-hover">
+
+                                    SD-WAN Orchestration
+
+                                </span>
+
+                            </a>-->
+
+                            <!-- item -->      
+
+                        </div>
+
+                    </div>
+
+                    <!-- item -->
+
+
+
+                    <!-- item -->
+
+                    <button class="accordion">Datacenter</button>
+
+                    <div class="panel">
+
+                        <!-- <div id="diagram-datacenter"></div> -->
+
+                        <div id="diagram-datacenter" class="list-group">
+
+                            <!-- item -->
+
+                            <!--<a class="list-group-item list-group-item-action tooltip"> 
+
+                                Cloud
+
+                                <span id="tooltip-span" class="tooltip-hover">
+
+                                    Cloud
+
+                                </span>
+
+                            </a>-->
+
+                            <!-- item -->
+
+                        </div>
+
+                    </div>
+
+                    <!-- item -->
+
+                </div>
+
+                <!-- diagrams -->
+
+            </div>
+
+
+
+        </div>
+
+    </div>		
+    </main>
+	<script type="text/javascript" src="https://templet.io/templet/productivity-tools/powerpoint-addin/node_modules/jquery/dist/jquery.js"></script>
+	<script type="text/javascript" src="https://templet.io/templet/productivity-tools/powerpoint-addin/src/taskpane/taskpane6.js?nocache=1"></script>
+</body>
+
+</html>

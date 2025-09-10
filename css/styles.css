@@ -1,0 +1,250 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600;700;800&display=swap");
+/**
+ * @license
+ * MyFonts Webfont Build ID 3893091, 2020-04-20T20:33:14-0400
+ * 
+ * The fonts listed in this notice are subject to the End User License
+ * Agreement(s) entered into by the website owner. All other parties are 
+ * explicitly restricted from using the Licensed Webfonts(s).
+ * 
+ * You may obtain a valid license at the URLs below.
+ * 
+ * Webfont: Nexa-Light by Fontfabric
+ * URL: https://www.myfonts.com/fonts/font-fabric/nexa/light/
+ * 
+ * Webfont: Nexa-Regular by Fontfabric
+ * URL: https://www.myfonts.com/fonts/font-fabric/nexa/regular/
+ * 
+ * Webfont: Nexa-Bold by Fontfabric
+ * URL: https://www.myfonts.com/fonts/font-fabric/nexa/bold/
+ * 
+ * Webfont: Nexa-Heavy by Fontfabric
+ * URL: https://www.myfonts.com/fonts/font-fabric/nexa/heavy/
+ * 
+ * 
+ * Webfonts copyright: Copyright Â© 2012 by Fontfabric. All rights reserved.
+ * 
+ * Â© 2020 MyFonts Inc
+*/
+/* @import must be at top of file, otherwise CSS will not work */
+@font-face {
+  font-family: "Nexa-Heavy";
+  src: url("fonts/Nexa-Heavy/font.woff2") format("woff2"), url("fonts/Nexa-Heavy/font.woff") format("woff");
+}
+@font-face {
+  font-family: "Nexa-Light";
+  src: url("fonts/Nexa-Light/font.woff2") format("woff2"), url("fonts/Nexa-Light/font.woff") format("woff");
+}
+@font-face {
+  font-family: "Nexa-Bold";
+  src: url("fonts/Nexa-Bold/font.woff2") format("woff2"), url("fonts/Nexa-Bold/font.woff") format("woff");
+}
+@font-face {
+  font-family: "Nexa-Regular";
+  src: url("fonts/Nexa-Regular/font.woff2") format("woff2"), url("fonts/Nexa-Regular/font.woff") format("woff");
+}
+.view-mode.nav-pills .nav-item:first-of-type .nav-link {
+  border-radius: 6px 0 0 6px;
+}
+.view-mode.nav-pills .nav-item:last-of-type .nav-link {
+  border-radius: 0 6px 6px 0;
+}
+.view-mode.nav-pills .nav-link {
+  font-size: 14px;
+  font-family: "Nexa-Bold";
+  color: #AEB2B9;
+  border: 1px solid #DADCDE;
+}
+.view-mode.nav-pills .nav-link.active {
+  color: #ffffff;
+  background-color: #23DD87;
+  border: 1px solid #23DD87;
+}
+.view-mode.nav-pills .show > .nav-link {
+  background-color: #23DD87;
+}
+
+.filter-container .navbar {
+  background: #FAFAFA 0% 0% no-repeat padding-box;
+  box-shadow: 0px 2px 0px #EBEEF2;
+  border-radius: 6px;
+  opacity: 1;
+}
+.filter-container .navbar .navbar-brand {
+  text-align: left;
+  font-size: 14px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  color: #AEB2B9;
+}
+.filter-container .navbar .navbar-toggler {
+  border: none;
+  outline: none;
+}
+.filter-container .navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+.filter-container .navbar .navbar-toggler .ico-plus {
+  display: none;
+}
+.filter-container .navbar .navbar-toggler.collapsed .ico-plus {
+  display: block;
+}
+.filter-container .navbar .navbar-toggler.collapsed .ico-minus {
+  display: none;
+}
+.filter-container .navbar .select2-container--default .select2-selection--single {
+  color: #212529;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  padding: 0.375rem 2.25rem 0.375rem 0.75rem;
+  -moz-padding-start: calc(0.75rem - 3px);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  height: auto;
+}
+.filter-container .navbar .select2-container .select2-selection--single .select2-selection__rendered {
+  color: #212529;
+  line-height: 1.5;
+  padding-left: 0;
+}
+.filter-container .navbar .select2-container--default .select2-selection--single .select2-selection__arrow {
+  height: 36px;
+  width: 36px;
+  background-color: #fff;
+  background-image: url(/image/down-select.svg);
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+}
+.filter-container .navbar .select2-container--default .select2-selection--single .select2-selection__arrow b {
+  display: none;
+}
+
+.container-pictures {
+  padding: 0 10px;
+}
+.container-pictures .item-box {
+  padding-right: 0;
+  padding-left: 0;
+  border: 5px solid #f4f6fb;
+}
+.container-pictures .item-box .image-item {
+  border-radius: 3px;
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.container-thumbnails {
+  padding: 0 10px;
+}
+.container-thumbnails .item-box {
+  padding-right: 0;
+  padding-left: 0;
+  border: 5px solid #f4f6fb;
+}
+.container-thumbnails .item-box .image-item {
+  border-radius: 3px;
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  background: #E4E6EB 0% 0% no-repeat padding-box;
+  border: 1px solid rgba(112, 112, 112, 0.2039215686);
+}
+
+.pagination {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  margin: 0;
+}
+.pagination .count-page {
+  font-size: 14px;
+  color: #646e77;
+}
+.pagination .nav-pages span {
+  color: #646e77;
+  border-radius: 3px;
+  margin: 0 5px;
+  border: 1px solid #d3d5db !important;
+  background: #f4f6fb !important;
+}
+.pagination .nav-pages button {
+  color: #ffffff;
+  background-color: #23DD8B !important;
+  border-radius: 3px;
+  border-color: #23DD8B !important;
+  margin: 0 5px;
+}
+.pagination .nav-pages button:hover {
+  color: white !important;
+  background: #05C46B !important;
+}
+.pagination .nav-pages button svg {
+  margin-left: 10px;
+  margin-right: 0px;
+  position: relative;
+  top: -1px;
+}
+.pagination .nav-pages button.previous {
+  color: #646e77;
+  border-radius: 3px;
+  margin: 0 5px;
+  border: 1px solid #d3d5db !important;
+  background: #f4f6fb !important;
+}
+.pagination .nav-pages button.previous svg {
+  margin-right: 10px;
+  margin-left: 0px;
+}
+.pagination .nav-pages button.previous .nav-prev_on {
+  display: none;
+}
+.pagination .nav-pages button.previous:hover {
+  color: #23DD8B !important;
+}
+.pagination .nav-pages button.previous:hover path {
+  fill: #23DD8B;
+  stroke: #23DD8B;
+}
+.pagination .nav-pages button.previous:hover .nav-prev {
+  display: none;
+}
+.pagination .nav-pages button.previous:hover .nav-prev_on {
+  display: inline-block;
+}
+.pagination .nav-pages button .nav-arrow {
+  height: 18px;
+  width: auto;
+}
+
+body {
+  font-family: "Nexa-Regular", "Poppins", sans-serif !important;
+  background-color: #F4F6FA;
+}
+
+.bg-dark {
+  background-color: #414042 !important;
+}
+
+h5 {
+  font-size: 14px;
+}
+
+p {
+  font-size: 10px;
+}
+
+/*# sourceMappingURL=styles.css.map */

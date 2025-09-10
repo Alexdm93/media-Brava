@@ -1,0 +1,35 @@
+.view-mode {
+	&.nav-pills {
+
+		.nav-item {
+			&:first-of-type {
+				.nav-link {
+					border-radius: 6px 0 0 6px;
+				}
+			}
+
+			&:last-of-type {
+				.nav-link {
+					border-radius: 0 6px 6px 0;
+				}
+			}
+		}
+
+		.nav-link {
+			font-size: 14px;
+			font-family: 'Nexa-Bold';
+			color: #AEB2B9;
+			border: 1px solid #DADCDE;
+
+			&.active {
+				color: #ffffff;
+				background-color: #23DD87;
+				border: 1px solid #23DD87;
+			}
+		}
+
+		.show>.nav-link {
+			background-color: #23DD87;
+		}
+	}
+}
